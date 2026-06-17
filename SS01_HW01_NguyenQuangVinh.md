@@ -1,0 +1,2 @@
+Đáp án lựa chọn: B
+Lý do:AI không thể làm đúng hết tất cả nên cần phải có sự kiểm soát của con người quyết định sử dụng hay không và kiểm thử.Còn nêú code thủ công mà không dùng AI thì đang lãng phí thời gian và sức mạnh của AI.
